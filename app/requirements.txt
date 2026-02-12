@@ -1,0 +1,13 @@
+streamlit
+langchain
+langchain-community
+langchain-core
+langchain-google-genai
+neo4j
+python-dotenv
+pandas
+plotly
+google-generativeai
+pyvis
+networkx
+asyncio
